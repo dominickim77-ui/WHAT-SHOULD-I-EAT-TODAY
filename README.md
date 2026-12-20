@@ -13,7 +13,7 @@
 | 사용자 입력 | 음식 종류 · 기분 · 예산 |
 | 추천 방식 | 조건 교집합 + 무작위 선택 + 직전 메뉴 중복 방지 (후보가 여러 개일 때) |
 | 기술 | HTML · CSS · JavaScript |
-| 배포 | Vercel |
+| 배포 | Vercel · [GitHub Pages](https://dominickim77-ui.github.io/WHAT-SHOULD-I-EAT-TODAY/) |
 | 제작일 | 2026.09.23 |
 
 
@@ -153,8 +153,8 @@ For narrow viewports, CSS changes the three-column option grid to a vertical lay
 ## 로컬 실행 / Run locally
 
 ```bash
-git clone https://github.com/dominickim77-ui/20260923_--.git
-cd 20260923_--
+git clone https://github.com/dominickim77-ui/WHAT-SHOULD-I-EAT-TODAY.git
+cd WHAT-SHOULD-I-EAT-TODAY
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -162,7 +162,7 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). On Windows use `py -3` if n
 
 ## 검증 기록 / Verification — 2026-12-20
 
-Original source baseline: [1b11739](https://github.com/dominickim77-ui/20260923_--/commit/1b1173900661ec63d897f31fdf8642054c1ceb37).
+Original source baseline: [1b11739](https://github.com/dominickim77-ui/WHAT-SHOULD-I-EAT-TODAY/commit/1b1173900661ec63d897f31fdf8642054c1ceb37).
 
 | Verification | Result |
 |---|---|
@@ -187,4 +187,4 @@ The 75-case check used Node.js 24.21.0 with simulated DOM clicks and a controlle
 - Expand the menu dataset only after deciding how to track real price sources and dietary/allergy limitations.
 - Add repeatable regression tests, mobile visual checks and a release after fixes are reviewed.
 
-The project is maintained as a learning snapshot. The repository name and existing deployment link remain unchanged; no new project-wide software license is asserted by this README.
+The project is maintained as a learning snapshot. The repository was renamed from `20260923_--` to `WHAT-SHOULD-I-EAT-TODAY` on 2026-12-20. The original Vercel live-demo URL remains unchanged; no new project-wide software license is asserted by this README.
